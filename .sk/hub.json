@@ -1,0 +1,290 @@
+{
+  "titulo": "SK-Juridico-1-7-6-18-12-I",
+  "arquivo": "index.html",
+  "itens": [
+    {
+      "path": "client/index.html",
+      "nome": "SK Jurídico — Assistente IA",
+      "desc": "",
+      "on": true,
+      "icone": "client/icons/icon.svg"
+    },
+    {
+      "path": "client/public/ferramentas/calculadora-sentenca.html",
+      "nome": "Calculadora da Sentença",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/colador.html",
+      "nome": "Colador de Links",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/colecionador.html",
+      "nome": "Colecionador de Comandos",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/comparador.html",
+      "nome": "Comparador de Versões",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/juntador.html",
+      "nome": "Juntador de Arquivos",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/laboratorio.html",
+      "nome": "Laboratório HTML",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/meu-chat/index.html",
+      "nome": "Meu Chat",
+      "desc": "",
+      "on": false,
+      "icone": "client/public/ferramentas/meu-chat/icons/icon-192.png"
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/ai-studio/index.html",
+      "nome": "AI Studio PC",
+      "desc": "",
+      "on": false,
+      "icone": "client/public/ferramentas/mini-juridico/ferramentas/ai-studio/icons/icon-192.png"
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/banco-neon.html",
+      "nome": "Banco de Dados (Neon)",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/cacabug/ferramentas/ai-studio/index.html",
+      "nome": "AI Studio PC",
+      "desc": "",
+      "on": false,
+      "icone": "client/public/ferramentas/mini-juridico/ferramentas/cacabug/ferramentas/ai-studio/icons/icon-192.png"
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/cacabug/ferramentas/meu-chat/index.html",
+      "nome": "Meu Chat",
+      "desc": "",
+      "on": false,
+      "icone": "client/public/ferramentas/mini-juridico/ferramentas/cacabug/ferramentas/meu-chat/icons/icon-192.png"
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/cacabug/index.html",
+      "nome": "Caça-Bug",
+      "desc": "",
+      "on": false,
+      "icone": "client/public/ferramentas/mini-juridico/ferramentas/cacabug/icons/icon-192.png"
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/calculadora-sentenca.html",
+      "nome": "Calculadora de Sentença — Modelo Geral (v25/11-A)",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/colador.html",
+      "nome": "Colador de Links",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/comunicacoes.html",
+      "nome": "Comunicações Processuais",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/conversor-indices.html",
+      "nome": "Conversor de Índices",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/datajud.html",
+      "nome": "Processos e Jurisprudência (CNJ)",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/estudio-historias/index.html",
+      "nome": "Estúdio de Histórias",
+      "desc": "",
+      "on": false,
+      "icone": "client/public/ferramentas/mini-juridico/ferramentas/estudio-historias/icones/icone.svg"
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/extrator-juridico.html",
+      "nome": "Extrator Jurídico — Maikon Caldeira OAB/MG 183712",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/extrator-regras.html",
+      "nome": "Extrator de Regras",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/extrator.html",
+      "nome": "Extrator de Sites",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/gerenciador-chaves.html",
+      "nome": "Gerenciador de Chaves",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/leitor-md.html",
+      "nome": "Leitor MD",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/limpador.html",
+      "nome": "Limpador de Processos",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/mapa-rotas.html",
+      "nome": "Mapa de Rotas",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/meu-chat/index.html",
+      "nome": "Meu Chat",
+      "desc": "",
+      "on": false,
+      "icone": "client/public/ferramentas/mini-juridico/ferramentas/meu-chat/icons/icon-192.png"
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/montador-padroes.html",
+      "nome": "Montador de Padrões",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/montador.html",
+      "nome": "Montador Universal",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/navegador-sk/index.html",
+      "nome": "Navegador SK",
+      "desc": "",
+      "on": false,
+      "icone": "client/public/ferramentas/mini-juridico/ferramentas/navegador-sk/icones/icone.svg"
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/perito.html",
+      "nome": "Perito de Metadados",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/testar-ia.html",
+      "nome": "Testar chave de IA",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/token-pdpj.html",
+      "nome": "Consulta PDPJ — chave PEM e token",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/transcrever.html",
+      "nome": "Transcrever Áudio",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/ferramentas/um-por-um.html",
+      "nome": "SK Um por Um",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/mini-juridico/index.html",
+      "nome": "SK Jurídico HTML",
+      "desc": "",
+      "on": false,
+      "icone": "client/public/ferramentas/mini-juridico/icons/icon-192.png"
+    },
+    {
+      "path": "client/public/ferramentas/montador-universal.html",
+      "nome": "Montador Universal",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/organizador.html",
+      "nome": "Organizador de Documentos",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ferramentas/verificador-citacoes.html",
+      "nome": "Verificador de Citações",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "client/public/ollama.html",
+      "nome": "🦙 Ollama — SK Jurídico",
+      "desc": "",
+      "on": false,
+      "icone": "client/public/icon-192.png"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "dourado",
+  "links": []
+}
